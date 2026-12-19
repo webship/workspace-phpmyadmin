@@ -1,0 +1,10 @@
+[
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos):",
+  "\"` runs SQL on its server as root in the web container,",
+  "` says what the site is; `--query \"",
+  "` sets up webship-js with the database manager step pack; `--run` runs the suite.",
+  "`bash cmd-phpmyadmin-project.sh",
+  "`bash cmd-tools-phpmyadmin-cli.sh",
+  "`bash cmd-tools-testing.sh",
+  "with the public docroot (PHP 8.3, the project's own database server: DDEV's MariaDB, or `--db-server mysql:8.0`; each container capped at 1 GB) at https://"
+]
