@@ -1,0 +1,12 @@
+{
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos):": "--install --add-users` من مجلد مواقع (dev وtest وsandboxes وdemos):",
+  "\"` runs SQL on its server as root in the web container,": "\"` يشغّل SQL على خادمه بحساب root في حاوية الويب،",
+  "` says what the site is; `--query \"": "` يعرض ما هو الموقع؛ `--query \"",
+  "` sets up webship-js with the database manager step pack; `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات مدير قواعد البيانات؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`bash cmd-phpmyadmin-project.sh": "`bash cmd-phpmyadmin-project.sh",
+  "`bash cmd-tools-phpmyadmin-cli.sh": "`bash cmd-tools-phpmyadmin-cli.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "with the public docroot (PHP 8.3, the project's own database server: DDEV's MariaDB, or `--db-server mysql:8.0`; each container capped at 1 GB) at https://": "بجذر الويب public (PHP 8.3 وخادم قاعدة بيانات المشروع نفسه: MariaDB من DDEV، أو `--db-server mysql:8.0`؛ وكل حاوية محدودة بـ 1 GB) على https://",
+  "phpMyAdmin": "phpMyAdmin",
+  "A builder for sites of phpMyAdmin, the web database manager (the official release, the test databases and the default accounts), and its checks": "منشئ لمواقع phpMyAdmin، مدير قواعد البيانات على الويب (الإصدار الرسمي، وقواعد بيانات الاختبار والحسابات الافتراضية)، وفحوصه"
+}
